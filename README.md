@@ -1,1 +1,1 @@
-Check out the extension at [extension](https://chromewebstore.google.com/detail/terraria-class-setups-min/jgmfmfdebcpcccfbncnajgajgdiiikbh?hl=en)
+Web extension that collapses Terarria wiki class setups guide into dropdown sections. Check out the extension at [extension](https://chromewebstore.google.com/detail/terraria-class-setups-min/jgmfmfdebcpcccfbncnajgajgdiiikbh?hl=en).
